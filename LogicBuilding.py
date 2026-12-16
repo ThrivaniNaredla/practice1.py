@@ -1,22 +1,24 @@
 # # find the GCD of the 2 numbers
-a = int(input("Enter first number: "))
-b = int(input("Enter second number: "))
-
-while b != 0:
-    a, b = b, a % b
-
-print("GCD =", a)
+def gcd (a,b):
+    n=min(a,b)
+    while (n != 0):
+        if (a % n == 0 and b % n == 0):
+            return
+        n -=1
+a=12
+b=18
+print(gcd(a,b))
 
 # # find the LCM of a 2 numbers
-a = int(input("Enter a number: "))
-b =int(input("Enter a number: "))
-i = 1
-while True:
-    if (a * i) % b == 0:
-        lcm = a * i
-        break
-    i = i + 1
-print("LCM =", lcm)
+def lcm (a,b):
+    n= max(a,b)
+    while (n<=a*b):
+        if (n%a == 0 and n%b == 0):
+            return n
+        n +=1
+a=3
+b=7
+print(lcm(a,b))
 
 # covert the numbers from decimal to binary 
 num = int(input("Enter a number: "))
@@ -37,6 +39,7 @@ while num != 0:
     num = num // 10
 print(largest)
 
+# write pascal triangle
 def generate_pascal_triangle(n):
     a=[1]
     print(arr)
@@ -51,6 +54,7 @@ def generate_pascal_triangle(n):
         arr = row
         i +=1
 
+# check wheater it is polindrome or not
 def str_is_palindrome(str):
     n = len(str)
     i = 0
@@ -63,6 +67,7 @@ def str_is_palindrome(str):
     return True
 print(str_is_palindrome("madam"))
 
+# find the sub string
 def gen_sub_string(str):
     n=len(str)
     i=0
@@ -76,6 +81,7 @@ def gen_sub_string(str):
         i=i+1
 print(gen_sub_string("cat"))
 
+# find the longest substring polindrome
 def long_substring_palindrome(str):
     n=len(str)
     i=0
